@@ -1,0 +1,43 @@
+{
+  "brand": "Mounet Em Dib",
+  "products": [
+    {
+      "title": "Fig Jam (Jar) \u2013 Mounet Em Dib",
+      "url": "https://madebynaturelb.com/shop/fig-jam-jar-mounet-em-dib/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3605168136-scaled.jpg",
+      "price": "5.50",
+      "file": "fig-jam-jar-mounet-em-dib.jpg"
+    },
+    {
+      "title": "Vinegar Apple (Bottle) \u2013 Mounet Em dib",
+      "url": "https://madebynaturelb.com/shop/vinegar-apple-bottle-mounet-em-dib/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3149289445-scaled.jpg",
+      "price": "3.00",
+      "file": "vinegar-apple-bottle-mounet-em-dib.jpg"
+    },
+    {
+      "title": "Thyme/Zaatar (Bag) \u2013 Mounet Em Dib",
+      "url": "https://madebynaturelb.com/shop/thyme-zaatar-bag-mounit-em-dib/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3120527738.jpg",
+      "price": "4.00",
+      "file": "thyme-zaatar-bag-mounit-em-dib.jpg"
+    },
+    {
+      "title": "Sundried Tomato (Jar) \u2013 Mounet Em Dib",
+      "url": "https://madebynaturelb.com/shop/sundried-tomato-jar-mounet-em-dib/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3149074212-1-scaled.jpg",
+      "price": "8.00",
+      "file": "sundried-tomato-jar-mounet-em-dib.jpg"
+    },
+    {
+      "title": "Soap Pack Flavored (3Pcs) \u2013 Mounet Em dib",
+      "url": "https://madebynaturelb.com/shop/soap-pack-flavored-3pcs-mounet-em-dib/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3605158819-1-scaled.jpg",
+      "price": "6.50",
+      "file": "soap-pack-flavored-3pcs-mounet-em-dib.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=mounet-em-dib-2"
+}
