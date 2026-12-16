@@ -2,6 +2,6 @@
   "name": "Mounet Em Dib",
   "slug": "mounet-em-dib",
   "iisName": "ArtisanMounetEmDib",
-  "domain": "mounet-em-dib.example.com",
+  "domain": "mounet-em-dib.duckdns.org",
   "previewPort": 6019
 }
